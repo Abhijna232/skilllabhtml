@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Portfolio</title>
+  <style>
+    /* --- General Styles --- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* --- Navbar --- */
+    nav {
+      background-color: #fff;
+      padding: 15px 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #6a5dfc;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: rgba(106,93,252,0.1);
+    }
+
+    .nav-links .active {
+      background-color: rgba(106,93,252,0.2);
+      font-weight: bold;
+    }
+
+    /* --- Header --- */
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #6a5dfc;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* --- Story Section --- */
+    .story-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 40px auto 60px;
+      align-items: center;
+      position: relative;
+    }
+
+    .story-image {
+      flex: 1 1 300px;
+      max-width: 300px;
+      position: relative;
+    }
+
+    .story-image img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Decorative mark */
+    .story-image::after {
+      content: "★";
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      font-size: 2rem;
+      color: #6a5dfc;
+    }
+
+    .story-text {
+      flex: 2 1 400px;
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    /* --- Separation line --- */
+    .separator {
+      width: 80%;
+      height: 2px;
+      background: #ddd;
+      margin: 60px auto 40px;
+      border-radius: 1px;
+    }
+
+    /* --- Skills Grid --- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 25px;
+      max-width: 900px;
+      margin: 0 auto 80px;
+    }
+
+    .skill-tile {
+      background: linear-gradient(135deg, #6a5dfc, #42a5f5);
+      color: #fff;
+      text-align: center;
+      padding: 30px 10px;
+      border-radius: 15px;
+      font-weight: 600;
+      font-size: 1rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .skill-tile:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 800px) {
+      .story-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+      }
+
+      .story-text {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 500px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-logo">Abhijna S</div>
+    <div class="nav-links">
+      <a href="a.html">Home</a>
+      <a href="aaa.html" class="active">About</a>
+      <a href="aa.html">Projects</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>About me!</h1>
+    <p>Learn more about my journey, experiences, and the skills I've acquired along the way.</p>
+  </header>
+
+  <!-- Story Section -->
+  <section class="story-section">
+    <div class="story-image">
+      <img src="https://cdn1.iconfinder.com/data/icons/avatars-1-5/136/73-512.png" alt="Profile Image">
+    </div>
+    <div class="story-text">
+      <p>Hello! I'm Abhijna S, a passionate developer and designer who loves bringing ideas to life through code and creativity.My approach combines problem-solving with an eye for design, ensuring that every project is not only functional but also visually appealing.</p>
+      <p>I enjoy exploring new technologies, collaborating with creative minds, and continuously improving my skills to stay ahead in the ever-evolving tech landscape.</p>
+    </div>
+  </section>
+
+  <!-- Separation Line -->
+  <div class="separator"></div>
+
+  <!-- Skills Grid -->
+  <section class="skills-grid">
+    <div class="skill-tile">HTML</div>
+    <div class="skill-tile">CSS</div>
+    <div class="skill-tile">JavaScript</div>
+    <div class="skill-tile">React</div>
+    <div class="skill-tile">Python</div>
+    <div class="skill-tile">Java</div>
+    <div class="skill-tile">Git</div>
+    <div class="skill-tile">SQL</div>
+    <div class="skill-tile">UI/UX Design</div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abhijna S — The Explorer's Base</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent-1: #6D28D9;
+      --accent-2: #2563EB;
+      --text: #111827;
+      --muted: #6b7280;
+      --bg: #f6f9fc;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: white;
+      border-bottom: 1px solid rgba(16, 24, 40, 0.04);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      text-decoration: none;
+      color: var(--accent-2);
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    .main-nav {
+      display: flex;
+      gap: 18px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+    }
+
+    .nav-link:hover {
+      background: rgba(37,99,235,0.06);
+      color: var(--accent-2);
+    }
+
+    .nav-link.active {
+      background: linear-gradient(180deg, rgba(99,102,241,0.12), rgba(99,102,241,0.02));
+      color: var(--accent-2);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: white;
+      padding: 0 20px;
+    }
+
+    .hero-text {
+      max-width: 700px;
+    }
+
+    .hero-title {
+      font-size: 52px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-sub {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 18px;
+      opacity: 0.9;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 30px;
+      background: white;
+      color: var(--accent-2);
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /* WHAT I DO SECTION */
+    .what-do {
+  padding: 30px 0;
+  text-align: center;
+  margin-top: -20px; /* optional small lift */
+}
+
+    
+
+    .what-do h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .what-do p {
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 0;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="a.html">Abhijna S</a>
+      <nav class="main-nav">
+        <a href="a.html" class="nav-link active">Home</a>
+        <a href="aaa.html" class="nav-link">About</a>
+        <a href="aa.html" class="nav-link">Projects</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="hero-title">Abhijna S</h1>
+        <p class="hero-sub">Full-Stack Developer & Digital Explorer</p>
+        <p class="hero-desc">
+          I build thoughtful web experiences that blend clean code, strong UX, and modern design.
+          I love solving complex problems, learning new tech, and turning ideas into resilient products.
+        </p>
+        <a href="projects.html" class="btn">Explore My Work</a>
+      </div>
+    </section>
+
+    <section class="what-do">
+      <h2>What I Do</h2>
+  </main>
+</body>
+</html>
